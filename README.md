@@ -10,9 +10,8 @@ Write a word with your finger in the bottom pad. When you pause, the app shrinks
 ## How to use
 - Write **one word** between the dashed top guide and the solid baseline. Small letters go above the middle dotted line; tails (g, y, p) go below the baseline.
 - Stop writing for about 1 second and the word jumps onto the paper. Words wrap to the next line on their own.
-- **␣ Space** adds an extra gap. **↵ Line** starts a new line. **⌫ Undo** removes the last word.
-- **⏱ Auto / ✋ Manual** switches between auto-placing and placing only when you press **✓ Done**.
-- 🎨 theme · ✏️ pen thickness · 🔍 line size · 💾 save page as PNG (Pictures/HandNote) · 🗑 clear.
+- On the writing card: Space, New line, Undo, and the round ✓ button to place a word right away.
+- Top bar: paper theme, pen thickness, line size, and a ⋮ menu (auto-place on/off, save as PNG to Pictures/HandNote, clear page).
 
 Your page is saved automatically and comes back when you reopen the app.
 

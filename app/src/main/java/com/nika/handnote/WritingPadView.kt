@@ -178,23 +178,26 @@ class WritingPadView(context: Context) : View(context) {
 
         // Guide lines
         guidePaint.color = t.padGuide
-        guidePaint.strokeWidth = 1.2f * dp
-        guidePaint.pathEffect = DashPathEffect(floatArrayOf(10 * dp, 8 * dp), 0f)
+        guidePaint.strokeWidth = 1f * dp
+        guidePaint.alpha = 160
+        guidePaint.pathEffect = DashPathEffect(floatArrayOf(6 * dp, 6 * dp), 0f)
         canvas.drawLine(side, topGuide, w - side, topGuide, guidePaint)
 
-        guidePaint.alpha = 110
+        guidePaint.alpha = 90
         guidePaint.pathEffect = DashPathEffect(floatArrayOf(3 * dp, 6 * dp), 0f)
         canvas.drawLine(side, midGuide, w - side, midGuide, guidePaint)
 
         guidePaint.alpha = 255
         guidePaint.pathEffect = null
-        guidePaint.strokeWidth = 2f * dp
+        guidePaint.strokeWidth = 1.5f * dp
         canvas.drawLine(side, baseLine, w - side, baseLine, guidePaint)
 
         if (strokes.isEmpty()) {
             hintPaint.color = t.padGuide
-            hintPaint.textSize = 15 * dp
-            canvas.drawText("Write a word here with your finger", w / 2f, height * 0.88f, hintPaint)
+            hintPaint.alpha = 170
+            hintPaint.textSize = 13 * dp
+            hintPaint.letterSpacing = 0.04f
+            canvas.drawText("Write a word on the line", w / 2f, height * 0.88f, hintPaint)
         }
 
         // Ink – same thickness relationship as on the paper, so it looks the same.
